@@ -25,14 +25,6 @@
         </span>
       </p>
     </div>
-
-    <div class="col-span-2 row-start-4 w-full flex justify-center">
-      <button
-        class="h-10 text-white border-orange-400 border-2 px-16 py-2 rounded-lg hover:bg-orange-400 hover:text-black hover:px-20 transition duration-300 ease-in-out"
-      >
-        <a class="text-xl sub-font"> projects </a>
-      </button>
-    </div>
   </div>
   <div class="w-full h-full"></div>
 </template>
