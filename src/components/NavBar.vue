@@ -3,10 +3,10 @@
     <div class="nav-content">
       <!-- Navigation Links -->
       <div class="nav-links uppercase">
-        <a href="https://github.com/AlexGit123" class="nav-item" title="GitHub"> home </a>
-        <a class="nav-item" title="LinkedIn"> projects </a>
-        <a href="#" class="nav-item" title="Download CV"> experience </a>
-        <a href="#" class="nav-item" title="Download CV"> contact </a>
+        <a href="#" class="nav-item" title="home"> home </a>
+        <a href="#" class="nav-item" title="projects"> projects </a>
+        <a href="#" class="nav-item" title="experience"> experience </a>
+        <a href="#" class="nav-item" title="contact"> contact </a>
       </div>
     </div>
   </nav>
