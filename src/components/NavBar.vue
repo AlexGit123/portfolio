@@ -2,26 +2,11 @@
   <nav class="compact-sidebar">
     <div class="nav-content">
       <!-- Navigation Links -->
-      <div class="nav-links">
-        <a href="https://github.com/AlexGit123" class="nav-item" title="GitHub">
-          HOME
-        </a>
-
-        <a
-          href="https://www.linkedin.com/in/alex-doerfer-a004611b7/"
-          class="nav-item"
-          title="LinkedIn"
-        >
-          PROJECTS
-        </a>
-
-        <a href="#" class="nav-item" title="Download CV">
-          PROCESS
-        </a>
-
-        <a href="#" class="nav-item" title="Download CV">
-          CONTACT
-        </a>
+      <div class="nav-links uppercase">
+        <a href="https://github.com/AlexGit123" class="nav-item" title="GitHub"> home </a>
+        <a class="nav-item" title="LinkedIn"> projects </a>
+        <a href="#" class="nav-item" title="Download CV"> experience </a>
+        <a href="#" class="nav-item" title="Download CV"> contact </a>
       </div>
     </div>
   </nav>
@@ -99,7 +84,7 @@ export default {
   justify-content: center;
   width: auto;
   height: 48px;
-  padding: 10px ;
+  padding: 10px;
   border-radius: 12px;
   text-decoration: none;
   color: #9ca3af;
