@@ -1,12 +1,5 @@
 <template>
-  <div
-    id="container"
-    class="experience-section w-full h-full min-h-dvh"
-    :style="{
-      '--active-brand-color': activeExperience.brandColor,
-      '--active-brand-color-secondary': activeExperience.brandColorSecondary
-    }"
-  >
+  <div id="container" class="experience-section w-full h-full min-h-dvh">
     <header class="projects-header">
       <p class="section-kicker">Current and past work</p>
       <div class="header-grid">
@@ -33,8 +26,7 @@
           </div>
 
           <div
-            style="font-family: 'Bebas Neue', sans-serif"
-            class="flex ml-10 justify-between flex-1 min-w-0 border-b border-[#FFFFFF]/30"
+            class="header-font flex ml-10 justify-between flex-1 min-w-0 border-b border-[#FFFFFF]/30"
             v-if="experiences.length"
           >
             <h1 class="uppercase text-4xl">
@@ -46,7 +38,7 @@
 
         <div>
           <div v-if="experiences.length" style="margin: 0" class="pl-16 space-y-2 pt-4">
-            <div style="font-family: 'Bebas Neue', sans-serif" class="uppercase text-4xl">
+            <div class="header-font uppercase text-4xl">
               {{ experience.role }}
             </div>
             <p class="text-white/70 experience-desc">{{ experience.description }}</p>
@@ -59,86 +51,48 @@
 
             <div
               class="relative"
-              id="freelance-section"
+              id="freelance-gigs-section"
               v-if="experiences.length && experience.company === 'des'"
             >
-            <!-- main line for gig experience -->
-              <div
-                class="absolute mt-2 max-w-0.5 min-w-0.5 min-h-full bg-orange-400 flex flex-col align-middle justify-center items-center rounded-md font-bold"
-              ></div>
-
-              <div>
-                <div class="flex flex-row">
-                  <div class="w-fit flex">
-                    <div
-                      class="mt-2 max-w-6 min-w-6 min-h-0.5 max-h-0.5 bg-orange-400 justify-center"
-                    ></div>
-                    <div
-                      class="w-4 h-4 bg-orange-400 flex flex-col align-middle justify-center items-center rounded-full font-bold"
-                    ></div>
-                  </div>
+              <div v-if="experiences.length && experience.company === 'des' && experience.gigs">
+                <div
+                  v-for="(gig, gigIndex) in experience.gigs"
+                  :key="gigIndex"
+                  class="relative pb-4 pt-4"
+                >
                   <div
-                    style="font-family: 'Bebas Neue', sans-serif"
-                    class="flex ml-10 justify-between flex-1 min-w-0 border-b border-[#FFFFFF]/30"
-                    v-if="experiences.length"
-                  >
-                    <h1 class="uppercase text-4xl">
-                      {{ experience.company }}
-                    </h1>
-                    <h1 class="uppercase text-2xl">{{ experience.duration }}</h1>
-                  </div>
-                </div>
+                    v-if="experience.gigs.length > 0"
+                    class="absolute left-0 w-0.5 bg-orange-400"
+                    :style="{
+                      top: gigIndex === 0 ? '0.2rem' : '0',
+                      bottom: gigIndex === experience.gigs.length - 1 ? 'calc(100% - 2.3rem)' : '0'
+                    }"
+                  ></div>
 
-                <div style="margin: 0" class="pl-20 space-y-2 pt-4" v-if="experiences.length">
-                  <div style="font-family: 'Bebas Neue', sans-serif" class="uppercase text-4xl">
-                    {{ experience.role }}
-                  </div>
-
-                  <p class="text-white/70 experience-desc">{{ experience.description }}</p>
-
-                  <ul class="tech-list uppercase text-white/90">
-                    <li v-for="tech in experience.stack" :key="tech">
-                      <span>{{ tech }}</span>
-                    </li>
-                  </ul>
-                </div>
-              </div>
-
-              <!-- second freelance-->
-              <div style="margin: 0" class="space-y-2 pt-4">
-                <div class="flex flex-row">
-                  <div class="w-fit flex">
+                  <div class="flex flex-row">
+                    <div class="w-fit flex items-center">
+                      <div class="w-8 h-0.5 bg-orange-400"></div>
+                      <div class="w-3 h-3 bg-orange-400 rounded-full"></div>
+                    </div>
                     <div
-                      class="mt-2 max-w-6 min-w-6 min-h-0.5 max-h-0.5 bg-orange-400 flex flex-col align-middle justify-center items-center rounded-md font-bold"
-                    ></div>
-                    <div
-                      class="w-4 h-4 bg-orange-400 flex flex-col align-middle justify-center items-center rounded-full font-bold"
-                    ></div>
-                  </div>
-                  <div
-                    style="font-family: 'Bebas Neue', sans-serif"
-                    class="flex ml-10 justify-between flex-1 min-w-0 border-b border-[#FFFFFF]/30"
-                    v-if="experiences.length"
-                  >
-                    <h1 class="uppercase text-4xl">
-                      {{ experience.company }}
-                    </h1>
-                    <h1 class="uppercase text-2xl">{{ experience.duration }}</h1>
-                  </div>
-                </div>
-
-                <div style="margin: 0" class="pl-20 space-y-2 pt-4" v-if="experiences.length">
-                  <div style="font-family: 'Bebas Neue', sans-serif" class="uppercase text-4xl">
-                    {{ experience.role }}
+                      class="header-font flex ml-10 justify-between flex-1 min-w-0 border-b border-[#FFFFFF]/30"
+                    >
+                      <h1 class="uppercase text-4xl">{{ gig.company }}</h1>
+                      <h1 class="uppercase text-2xl">{{ gig.duration }}</h1>
+                    </div>
                   </div>
 
-                  <p class="text-white/70 experience-desc">{{ experience.description }}</p>
-
-                  <ul class="tech-list uppercase text-white/90">
-                    <li v-for="tech in experience.stack" :key="tech">
-                      <span>{{ tech }}</span>
-                    </li>
-                  </ul>
+                  <div style="margin: 0" class="pl-20 space-y-2 pt-4">
+                    <div class="header-font uppercase text-4xl">
+                      {{ gig.role }}
+                    </div>
+                    <p class="text-white/70 experience-desc">{{ gig.description }}</p>
+                    <ul class="tech-list uppercase text-white/90">
+                      <li v-for="tech in gig.stack" :key="tech">
+                        <span>{{ tech }}</span>
+                      </li>
+                    </ul>
+                  </div>
                 </div>
               </div>
             </div>
@@ -151,8 +105,6 @@
   </div>
 </template>
 <script lang="ts" setup>
-import { ref, computed } from 'vue'
-
 type Experience = {
   index: string
   company: string
@@ -235,19 +187,6 @@ let experiences: Experience[] = [
     brandColorSecondary: '#4dc47d'
   }
 ]
-
-const activeExperienceId = ref(experiences[0].company)
-
-const activeExperience = computed(() => {
-  return (
-    experiences.find((experience) => experience.company === activeExperienceId.value) ??
-    experiences[0]
-  )
-})
-
-function selectExperience(company: string) {
-  activeExperienceId.value = company
-}
 </script>
 <style scoped>
 .experience-section {
@@ -273,44 +212,14 @@ function selectExperience(company: string) {
 }
 
 .experience-section::before {
-  opacity: 0.55;
+  opacity: 0.9;
   background-image: linear-gradient(rgba(244, 240, 234, 0.11) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(244, 240, 234, 0.11) 1px, transparent 1px),
-    repeating-linear-gradient(
-      135deg,
-      transparent 0,
-      transparent 42px,
-      color-mix(in srgb, var(--active-brand-color) 16%, transparent) 43px,
-      transparent 44px
-    );
+    linear-gradient(90deg, rgba(244, 240, 234, 0.11) 1px, transparent 1px);
   background-size:
-    72px 72px,
-    72px 72px,
+    124px 124px,
+    124px 124px,
     168px 168px;
-  mask-image: linear-gradient(90deg, rgba(0, 0, 0, 0.88), rgba(0, 0, 0, 0.28) 72%, transparent);
-}
-
-.experience-section::after {
-  opacity: 0.62;
-  background: linear-gradient(
-      90deg,
-      transparent 0 20%,
-      color-mix(in srgb, var(--active-brand-color) 22%, transparent) 20% 20.15%,
-      transparent 20.15%
-    ),
-    linear-gradient(
-      90deg,
-      transparent 0 58%,
-      rgba(244, 240, 234, 0.16) 58% 58.08%,
-      transparent 58.08%
-    ),
-    linear-gradient(
-      135deg,
-      transparent 0 64%,
-      color-mix(in srgb, var(--active-brand-color) 18%, transparent) 64% 64.2%,
-      transparent 64.2%
-    );
-  mask-image: linear-gradient(180deg, transparent, black 18%, black 78%, transparent);
+  mask-image: linear-gradient(90deg, rgba(0, 0, 0, 0.88), rgba(0, 0, 0, 0.28) 40%, transparent);
 }
 
 .projects-header,
@@ -404,7 +313,12 @@ function selectExperience(company: string) {
   color: rgba(244, 240, 234, 0.84);
   font-family: 'Ramabhadra', sans-serif;
   font-size: 1rem;
-  line-height: 1.5;
+  line-height: 2;
+}
+
+.header-font {
+  font-family: 'Bebas Neue', sans-serif;
+  letter-spacing: 0.01em;
 }
 
 .gradient-box {
