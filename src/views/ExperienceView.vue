@@ -20,7 +20,8 @@
       >
         <div class="flex flex-row">
           <div
-            class="max-w-10 min-w-10 min-h-10 max-h-10 bg-orange-400 flex flex-col justify-center items-center rounded-md font-bold"
+            style="font-family: 'Ramabhadra', sans-serif; letter-spacing: 0.05em"
+            class="max-w-10 min-w-10 min-h-10 max-h-10 bg-orange-400 flex flex-col justify-center items-center rounded-full font-bold"
           >
             <span class="text-black"> {{ experience.index }} </span>
           </div>
