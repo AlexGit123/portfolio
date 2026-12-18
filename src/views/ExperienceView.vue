@@ -1,6 +1,6 @@
 <template>
   <div id="container" class="experience-section w-full h-full min-h-dvh">
-    <header class="projects-header">
+    <header class="experiences-header">
       <p class="section-kicker">Current and past work</p>
       <div class="header-grid">
         <h2 id="projects-title">experience</h2>
@@ -100,8 +100,6 @@
           </div>
         </div>
       </div>
-
-      <!--- timeline -->
     </div>
   </div>
 </template>
@@ -223,8 +221,7 @@ let experiences: Experience[] = [
   mask-image: linear-gradient(90deg, rgba(0, 0, 0, 0.88), rgba(0, 0, 0, 0.28) 40%, transparent);
 }
 
-.projects-header,
-.projects-layout,
+.experiences-header,
 .experience-layout {
   position: relative;
   z-index: 1;
@@ -232,16 +229,12 @@ let experiences: Experience[] = [
   margin: auto;
 }
 
-.projects-header {
+.experiences-header {
   max-width: 1180px;
   margin: 0 auto clamp(2.25rem, 5vw, 4.5rem);
 }
 
 .section-kicker,
-.preview-kicker,
-.project-index,
-.project-meta,
-.experience-desc dt,
 .tech-list span {
   font-family: 'Bebas Neue', sans-serif;
   letter-spacing: 0.08em;
@@ -296,19 +289,6 @@ let experiences: Experience[] = [
   font-size: 0.85rem;
 }
 
-.gradient-text {
-  background: linear-gradient(
-    to right,
-    var(--company-brand-color),
-    var(--company-brand-color-secondary),
-    #f4f2f1
-  );
-  background-clip: text;
-  -webkit-background-clip: text;
-  color: transparent;
-  -webkit-text-fill-color: transparent;
-}
-
 .experience-desc {
   margin: 0;
   color: rgba(244, 240, 234, 0.84);
@@ -320,10 +300,6 @@ let experiences: Experience[] = [
 .header-font {
   font-family: 'Bebas Neue', sans-serif;
   letter-spacing: 0.01em;
-}
-
-.gradient-box {
-  background: linear-gradient(to right, rgba(211, 148, 71, 0.4) 0.1%, rgba(196, 119, 24, 0) 40%);
 }
 
 .experience-text-clr {
