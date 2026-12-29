@@ -1,12 +1,12 @@
 <template>
-  <div class="grid grid-cols-2 grid-rows-3 gap-4 min-h-dvh text-white p-10">
+  <div style="max-width: 1300px; margin: 0 auto;" class="grid grid-cols-2 grid-rows-3 gap-4 min-h-dvh text-white p-6">
     <div class="col-start">
-      <h1 class="title tracking-wider sub-font header">des</h1>
+      <h1 class="title tracking-wider sub-font header">digital engineering services</h1>
     </div>
-    <div class="flex justify-center">
-      <div class="col-start-2 row-start-1">
+    <div  class="flex justify-center">
+      <!-- <div class="col-start-2 row-start-1">
         <NavBar></NavBar>
-      </div>
+      </div> -->
     </div>
 
     <div class="col-start row-start-2 flex items-center">
@@ -49,7 +49,7 @@ window.setInterval(() => {
 }
 
 .header {
-  font-size: clamp(4.5rem, 13vw, 11rem);
+  font-size: clamp(4.5rem, 13vw, 6rem);
   line-height: 1;
   opacity: 0.8;
 }

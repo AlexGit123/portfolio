@@ -8,7 +8,7 @@
       </div>
     </header>
 
-    <div class="experience-layout">
+    <div class="experience-layout pt-10">
       <!-- container -->
       <!-- white horz bars -->
       <div class="w-0.5 h-full bg-white/20 absolute left-5 -z-10"></div>
@@ -123,29 +123,29 @@ let experiences: Experience[] = [
     role: 'Full-stack Developer',
     duration: 'Mar 2026 - Present',
     description:
-      'RoosterMaker: a Windows desktop app that imports staff schedules from CSV/Excel files, validates input formats, parses shifts and auto-generates standardised DOCX rosters — eliminating manual scheduling work for clients.',
-    stack: ['Vue', 'Electron', 'TypeScript', 'TailwindCSS'],
+      'Digital Engineering Services is my freelance practice for software engineering. I partner directly with individuals and teams to build new tools, create new features, and improve code quality, from architecture and code review to UX polish.',
+    stack: ['React', 'Vue', 'Electron', 'Python', 'TypeScript', 'TailwindCSS', 'SonarQube'],
     brandColor: '#c47718',
     brandColorSecondary: '#E0A14A',
     gigs: [
       {
         index: '01',
-        company: 'des',
-        role: 'Full-stack Developer',
+        company: 'khaio',
+        role: 'Software Engineer',
         duration: 'Mar 2026 - Present',
         description:
-          'RoosterMaker: a Windows desktop app that imports staff schedules from CSV/Excel files, validates input formats, parses shifts and auto-generates standardised DOCX rosters — eliminating manual scheduling work for clients.',
-        stack: ['Vue', 'Electron', 'TypeScript', 'TailwindCSS'],
-        brandColor: '#c47718',
-        brandColorSecondary: '#E0A14A'
+          'Developing a document handling and processing application. Refactoring the codebase with SonarQube and clarifying the document workflow UI.',
+        stack: ['React', 'Python', 'TailwindCSS', 'SonarQube'],
+        brandColor: '#3B226E',
+        brandColorSecondary: '#7B4DFF'
       },
       {
-        index: '01',
-        company: 'des',
+        index: '02',
+        company: 'woondroom',
         role: 'Full-stack Developer',
         duration: 'Mar 2026 - Present',
         description:
-          'RoosterMaker: a Windows desktop app that imports staff schedules from CSV/Excel files, validates input formats, parses shifts and auto-generates standardised DOCX rosters — eliminating manual scheduling work for clients.',
+          'Electron desktop app that turns CSV/Excel staff schedules into standardised DOCX rosters, eliminating manual scheduling work.',
         stack: ['Vue', 'Electron', 'TypeScript', 'TailwindCSS'],
         brandColor: '#c47718',
         brandColorSecondary: '#E0A14A'
@@ -158,7 +158,7 @@ let experiences: Experience[] = [
     role: 'Front-end Developer',
     duration: 'Mar 2025 - Mar 2026',
     description:
-      'Built and maintained an Angular/TypeScript ERP platform covering master data, finance, logistics and operations. Refactored ~90% of the master data module, integrated REST APIs with application interfaces, and improved usability by refactoring legacy layouts into reusable SCSS components. Collaborated closely with product owners and stakeholders to translate business needs into functionality.',
+      'Built and maintained an Angular/TypeScript ERP platform covering finance, logistics and operations. Refactored ~90% of the master data module and modernised legacy layouts into reusable components.',
     stack: ['Angular', 'TypeScript', 'REST APIs'],
     brandColor: '#D83100',
     brandColorSecondary: '#FF7A3D'
@@ -169,7 +169,7 @@ let experiences: Experience[] = [
     role: 'Software Engineer',
     duration: 'Feb 2024 - Jul 2024',
     description:
-      'Built the Digital Anatomy learning platform: a two-system educational app combining an interactive Unreal Engine 3D front end with a Django web back end. Designed relational database models for anatomical reference data and quizzes, implemented two-way REST API/JSON data exchange between the systems, and wrote unit and integration tests. Collaborated with nursing educators and documented the architecture with C4 diagrams.',
+      'Built the Digital Anatomy learning platform, pairing an interactive Unreal Engine 3D front end with a Django back end. Designed the database, REST API exchange, and test suite.',
     stack: ['Python', 'Django', 'Unreal Engine', 'SQLite'],
     brandColor: '#75177A',
     brandColorSecondary: '#C347C8'
@@ -180,7 +180,7 @@ let experiences: Experience[] = [
     role: 'Full-stack Developer',
     duration: 'Sep 2022 - Feb 2023',
     description:
-      'Contributed to Plingspot, a SaaS business management platform for hospitality companies. Built analytics dashboards with Vue, ApexCharts, PHP and Laravel to visualise Wi-Fi connections, NFC/QR interactions and service usage. Developed backend queries and API integrations to transform MySQL data for reporting, and implemented cross-location comparison dashboards.',
+      'Contributed to Plingspot, a SaaS management platform for hospitality companies. Built analytics dashboards visualising Wi-Fi, NFC/QR and service usage across locations.',
     stack: ['Vue', 'PHP', 'Laravel', 'MySQL', 'ApexCharts'],
     brandColor: '#1a6e3c',
     brandColorSecondary: '#4dc47d'
@@ -225,13 +225,15 @@ let experiences: Experience[] = [
 .experience-layout {
   position: relative;
   z-index: 1;
-  max-width: 1180px;
-  margin: auto;
+  max-width: 800px;
+  margin: 0 clamp(2.25rem, 5vw, 4.5rem);
+  /* margin-left: auto;
+  margin-right: auto; */
 }
 
 .experiences-header {
   max-width: 1180px;
-  margin: 0 auto clamp(2.25rem, 5vw, 4.5rem);
+  margin: 0  clamp(2.25rem, 5vw, 4.5rem);
 }
 
 .section-kicker,

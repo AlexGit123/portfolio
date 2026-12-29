@@ -5,6 +5,7 @@ import FooterView from './views/FooterView.vue'
 import ContainerView from './views/ContainerView.vue'
 import ProjectsView from './views/ProjectsView.vue'
 import ExperienceView from './views/ExperienceView.vue'
+import AboutView from './views/AboutView.vue'
 onMounted(() => {})
 </script>
 <template>
@@ -16,6 +17,7 @@ onMounted(() => {})
   </div>
   <ProjectsView></ProjectsView>
   <ExperienceView></ExperienceView>
+  <AboutView></AboutView>
   <FooterView></FooterView>
 </template>
 <style>
