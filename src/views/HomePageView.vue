@@ -1,9 +1,9 @@
 <template>
-  <div style="max-width: 1300px; margin: 0 auto;" class="grid grid-cols-2 grid-rows-3 gap-4 min-h-dvh text-white p-6">
+  <div class="grid-w grid grid-cols-2 grid-rows-3 gap-4 min-h-dvh text-white p-6">
     <div class="col-start">
       <h1 class="title tracking-wider sub-font header">digital engineering services</h1>
     </div>
-    <div  class="flex justify-center">
+    <div class="flex justify-center">
       <!-- <div class="col-start-2 row-start-1">
         <NavBar></NavBar>
       </div> -->
@@ -30,7 +30,7 @@
 </template>
 <script lang="ts" setup>
 import { ref } from 'vue'
-import NavBar from '../components/NavBar.vue'
+// import NavBar from '../components/NavBar.vue'
 
 const currentTime = ref(new Date().toLocaleTimeString('en-GB', { hour12: false }))
 
@@ -40,6 +40,12 @@ window.setInterval(() => {
 </script>
 <style scoped>
 @import url('https://fonts.googleapis.com/css2?family=Geneva&display=swap');
+
+.grid-w {
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
 .font {
   font-family: 'Ramabhadra', sans-serif;
 }
